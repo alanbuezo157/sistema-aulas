@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Administración de Aulas Universitarias</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Sistema de Administración de Aulas</h1>
+            <p>Universidad Tecnológica - 5 Módulos con 6 Aulas cada uno</p>
+        </div>
+    </header>
+    
+    <nav>
+        <div class="container">
+            <ul>
+                <li><a href="#" class="nav-link active" data-section="dashboard">Dashboard</a></li>
+                <li><a href="#" class="nav-link" data-section="modules">Módulos y Aulas</a></li>
+                <li><a href="#" class="nav-link" data-section="teachers">Maestros</a></li>
+                <li><a href="#" class="nav-link" data-section="assignments">Asignaciones</a></li>
+                <li><a href="#" class="nav-link" data-section="schedule">Horarios</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    <main class="container">
+        <section id="dashboard" class="section active">
+            <h2>Dashboard General</h2>
+            <div class="modules-grid">
+                <div class="module-card">
+                    <h3>Módulo A</h3>
+                    <p>6 aulas</p>
+                    <p class="classroom-info">4 ocupadas, 2 disponibles</p>
+                </div>
+                <div class="module-card">
+                    <h3>Módulo B</h3>
+                    <p>6 aulas</p>
+                    <p class="classroom-info">3 ocupadas, 3 disponibles</p>
+                </div>
+                <div class="module-card">
+                    <h3>Módulo C</h3>
+                    <p>6 aulas</p>
+                    <p class="classroom-info">5 ocupadas, 1 disponible</p>
+                </div>
+                <div class="module-card">
+                    <h3>Módulo D</h3>
+                    <p>6 aulas</p>
+                    <p class="classroom-info">2 ocupadas, 4 disponibles</p>
+                </div>
+                <div class="module-card">
+                    <h3>Módulo E</h3>
+                    <p>6 aulas</p>
+                    <p class="classroom-info">6 ocupadas, 0 disponibles</p>
+                </div>
+            </div>
+            
+            <div style="margin-top: 40px;">
+                <h3>Asignaciones Recientes</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Aula</th>
+                            <th>Maestro</th>
+                            <th>Materia</th>
+                            <th>Horario</th>
+                            <th>Estado</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>A-201</td>
+                            <td>Dr. García</td>
+                            <td>Matemáticas Avanzadas</td>
+                            <td>Lun-Mie 08:00-10:00</td>
+                            <td><span class="status-badge status-occupied">Ocupada</span></td>
+                        </tr>
+                        <tr>
+                            <td>B-105</td>
+                            <td>Dra. Martínez</td>
+                            <td>Programación I</td>
+                            <td>Mar-Jue 14:00-16:00</td>
+                            <td><span class="status-badge status-occupied">Ocupada</span></td>
+                        </tr>
+                        <tr>
+                            <td>C-302</td>
+                            <td>Dr. López</td>
+                            <td>Física Cuántica</td>
+                            <td>Vie 10:00-13:00</td>
+                            <td><span class="status-badge status-available">Disponible</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+        
+        <section id="modules" class="section">
+            <h2>Módulos y Aulas</h2>
+            <div class="form-group">
+                <label for="module-select">Seleccionar Módulo:</label>
+                <select id="module-select">
+                    <option value="module-a">Módulo A</option>
+                    <option value="module-b">Módulo B</option>
+                    <option value="module-c">Módulo C</option>
+                    <option value="module-d">Módulo D</option>
+                    <option value="module-e">Módulo E</option>
+                </select>
+            </div>
+            
+            <div class="classrooms-list">
+                <div class="classroom-card occupied">
+                    <h4>A-101</h4>
+                    <p class="classroom-info">Capacidad: 40 estudiantes</p>
+                    <p class="classroom-info">Equipamiento: Proyector, Pizarra</p>
+                    <p><span class="status-badge status-occupied">Ocupada</span></p>
+                </div>
+                <div class="classroom-card occupied">
+                    <h4>A-102</h4>
+                    <p class="classroom-info">Capacidad: 35 estudiantes</p>
+                    <p class="classroom-info">Equipamiento: Pizarra, Computadoras</p>
+                    <p><span class="status-badge status-occupied">Ocupada</span></p>
+                </div>
+                <div class="classroom-card available">
+                    <h4>A-103</h4>
+                    <p class="classroom-info">Capacidad: 50 estudiantes</p>
+                    <p class="classroom-info">Equipamiento: Proyector, Sonido</p>
+                    <p><span class="status-badge status-available">Disponible</span></p>
+                </div>
+                <div class="classroom-card occupied">
+                    <h4>A-201</h4>
+                    <p class="classroom-info">Capacidad: 30 estudiantes</p>
+                    <p class="classroom-info">Equipamiento: Laboratorio</p>
+                    <p><span class="status-badge status-occupied">Ocupada</span></p>
+                </div>
+                <div class="classroom-card available">
+                    <h4>A-202</h4>
+                    <p class="classroom-info">Capacidad: 45 estudiantes</p>
+                    <p class="classroom-info">Equipamiento: Proyector, Pizarra</p>
+                    <p><span class="status-badge status-available">Disponible</span></p>
+                </div>
+                <div class="classroom-card occupied">
+                    <h4>A-203</h4>
+                    <p class="classroom-info">Capacidad: 60 estudiantes</p>
+                    <p class="classroom-info">Equipamiento: Auditorio</p>
+                    <p><span class="status-badge status-occupied">Ocupada</span></p>
+                </div>
+            </div>
+            
+            <div style="margin-top: 30px;">
+                <button id="add-classroom-btn">Agregar Nueva Aula</button>
+            </div>
+        </section>
+        
+        <section id="teachers" class="section">
+            <h2>Gestión de Maestros</h2>
+            <div class="form-group">
+                <button id="add-teacher-btn">Agregar Nuevo Maestro</button>
+            </div>
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Nombre</th>
+                        <th>Especialidad</th>
+                        <th>Correo Electrónico</th>
+                        <th>Teléfono</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1001</td>
+                        <td>Dr. Carlos García</td>
+                        <td>Matemáticas</td>
+                        <td>c.garcia@universidad.edu</td>
+                        <td>555-1234</td>
+                        <td>
+                            <button class="action-btn edit-btn">Editar</button>
+                            <button class="action-btn delete-btn">Eliminar</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>1002</td>
+                        <td>Dra. Ana Martínez</td>
+                        <td>Informática</td>
+                        <td>a.martinez@universidad.edu</td>
+                        <td>555-5678</td>
+                        <td>
+                            <button class="action-btn edit-btn">Editar</button>
+                            <button class="action-btn delete-btn">Eliminar</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>1003</td>
+                        <td>Dr. Roberto López</td>
+                        <td>Física</td>
+                        <td>r.lopez@universidad.edu</td>
+                        <td>555-9012</td>
+                        <td>
+                            <button class="action-btn edit-btn">Editar</button>
+                            <button class="action-btn delete-btn">Eliminar</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>1004</td>
+                        <td>Dra. María Rodríguez</td>
+                        <td>Química</td>
+                        <td>m.rodriguez@universidad.edu</td>
+                        <td>555-3456</td>
+                        <td>
+                            <button class="action-btn edit-btn">Editar</button>
+                            <button class="action-btn delete-btn">Eliminar</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        
+        <section id="assignments" class="section">
+            <h2>Asignación de Aulas a Maestros</h2>
+            <div class="form-group">
+                <button id="new-assignment-btn">Nueva Asignación</button>
+            </div>
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>Aula</th>
+                        <th>Maestro</th>
+                        <th>Materia</th>
+                        <th>Horario</th>
+                        <th>Semestre</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>A-101</td>
+                        <td>Dr. Carlos García</td>
+                        <td>Matemáticas Avanzadas</td>
+                        <td>Lun-Mie 08:00-10:00</td>
+                        <td>2023-2</td>
+                        <td>
+                            <button class="action-btn edit-btn">Modificar</button>
+                            <button class="action-btn delete-btn">Cancelar</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>B-105</td>
+                        <td>Dra. Ana Martínez</td>
+                        <td>Programación I</td>
+                        <td>Mar-Jue 14:00-16:00</td>
+                        <td>2023-2</td>
+                        <td>
+                            <button class="action-btn edit-btn">Modificar</button>
+                            <button class="action-btn delete-btn">Cancelar</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>C-302</td>
+                        <td>Dr. Roberto López</td>
+                        <td>Física Cuántica</td>
+                        <td>Vie 10:00-13:00</td>
+                        <td>2023-2</td>
+                        <td>
+                            <button class="action-btn edit-btn">Modificar</button>
+                            <button class="action-btn delete-btn">Cancelar</button>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>D-201</td>
+                        <td>Dra. María Rodríguez</td>
+                        <td>Química Orgánica</td>
+                        <td>Lun-Vie 16:00-18:00</td>
+                        <td>2023-2</td>
+                        <td>
+                            <button class="action-btn edit-btn">Modificar</button>
+                            <button class="action-btn delete-btn">Cancelar</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        
+        <section id="schedule" class="section">
+            <h2>Horarios de Aulas</h2>
+            <div class="form-group">
+                <label for="schedule-module">Seleccionar Módulo:</label>
+                <select id="schedule-module">
+                    <option value="module-a">Módulo A</option>
+                    <option value="module-b">Módulo B</option>
+                    <option value="module-c">Módulo C</option>
+                    <option value="module-d">Módulo D</option>
+                    <option value="module-e">Módulo E</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label for="schedule-day">Seleccionar Día:</label>
+                <select id="schedule-day">
+                    <option value="monday">Lunes</option>
+                    <option value="tuesday">Martes</option>
+                    <option value="wednesday">Miércoles</option>
+                    <option value="thursday">Jueves</option>
+                    <option value="friday">Viernes</option>
+                    <option value="saturday">Sábado</option>
+                </select>
+            </div>
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>Hora</th>
+                        <th>A-101</th>
+                        <th>A-102</th>
+                        <th>A-103</th>
+                        <th>A-201</th>
+                        <th>A-202</th>
+                        <th>A-203</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>08:00 - 09:00</td>
+                        <td>Matemáticas Avanzadas<br>Dr. García</td>
+                        <td class="available">Disponible</td>
+                        <td>Programación I<br>Dra. Martínez</td>
+                        <td class="available">Disponible</td>
+                        <td>Física Cuántica<br>Dr. López</td>
+                        <td class="available">Disponible</td>
+                    </tr>
+                    <tr>
+                        <td>09:00 - 10:00</td>
+                        <td>Matemáticas Avanzadas<br>Dr. García</td>
+                        <td class="available">Disponible</td>
+                        <td>Programación I<br>Dra. Martínez</td>
+                        <td>Química Orgánica<br>Dra. Rodríguez</td>
+                        <td>Física Cuántica<br>Dr. López</td>
+                        <td class="available">Disponible</td>
+                    </tr>
+                    <tr>
+                        <td>10:00 - 11:00</td>
+                        <td class="available">Disponible</td>
+                        <td>Inglés Técnico<br>Prof. Smith</td>
+                        <td class="available">Disponible</td>
+                        <td>Química Orgánica<br>Dra. Rodríguez</td>
+                        <td class="available">Disponible</td>
+                        <td>Ética Profesional<br>Dr. Fernández</td>
+                    </tr>
+                    <tr>
+                        <td>11:00 - 12:00</td>
+                        <td class="available">Disponible</td>
+                        <td>Inglés Técnico<br>Prof. Smith</td>
+                        <td>Base de Datos<br>Dr. Herrera</td>
+                        <td class="available">Disponible</td>
+                        <td>Estadística<br>Dra. Vargas</td>
+                        <td>Ética Profesional<br>Dr. Fernández</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+    
+    <footer>
+        <div class="container">
+            <p>Sistema de Administración de Aulas Universitarias &copy; 2023</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
